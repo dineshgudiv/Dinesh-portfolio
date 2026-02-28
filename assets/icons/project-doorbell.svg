@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Smart doorbell system placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#0b3f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="80" y="70" width="330" height="400" rx="28" fill="#e6dccf" opacity="0.9"/>
+  <circle cx="245" cy="210" r="80" fill="#1f2937"/>
+  <circle cx="245" cy="210" r="58" fill="#0f172a"/>
+  <circle cx="245" cy="210" r="30" fill="#1d4ed8"/>
+  <rect x="190" y="320" width="110" height="110" rx="18" fill="#b7a896"/>
+  <rect x="450" y="110" width="420" height="320" rx="24" fill="#111827" opacity="0.85"/>
+  <polyline points="500,210 570,170 650,230 740,150" fill="none" stroke="#f59e0b" stroke-width="8"/>
+  <text x="500" y="380" font-family="Arial, sans-serif" font-size="26" fill="#f8fafc">Motion alerts + stream</text>
+</svg>
